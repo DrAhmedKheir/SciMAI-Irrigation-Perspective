@@ -1,0 +1,13 @@
+table,simulation,rows_compared,row_mismatches,values_compared,values_failed,max_abs_diff,missing_columns,apsim_errors_candidate,result
+Report_Season,Sehore_Wheat_Irrigation_POCScenarioS0,1,0,38,0,0.0,,0,PASS
+Report_Season,Sehore_Wheat_Irrigation_POCScenarioS1,1,0,38,0,0.0,,0,PASS
+Report_Season,Sehore_Wheat_Irrigation_POCScenarioS2,1,0,38,0,0.0,,0,PASS
+Report_Season,Sehore_Wheat_Irrigation_POCScenarioS3,1,0,38,0,0.0,,0,PASS
+Report_Season,Sehore_Wheat_Irrigation_POCScenarioS4,1,0,38,0,0.0,,0,PASS
+Report_Season,Sehore_Wheat_Irrigation_POCScenarioS5,1,0,38,0,0.0,,0,PASS
+Report_Daily,Sehore_Wheat_Irrigation_POCScenarioS0,365,0,20805,0,0.0,,0,PASS
+Report_Daily,Sehore_Wheat_Irrigation_POCScenarioS1,365,0,20805,0,0.0,,0,PASS
+Report_Daily,Sehore_Wheat_Irrigation_POCScenarioS2,365,0,20805,0,0.0,,0,PASS
+Report_Daily,Sehore_Wheat_Irrigation_POCScenarioS3,365,0,20805,0,0.0,,0,PASS
+Report_Daily,Sehore_Wheat_Irrigation_POCScenarioS4,365,0,20805,0,0.0,,0,PASS
+Report_Daily,Sehore_Wheat_Irrigation_POCScenarioS5,365,0,20805,0,0.0,,0,PASS

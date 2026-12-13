@@ -1,0 +1,15 @@
+check,result,detail
+Exit code 0 (both runs),PASS,"[0, 0]"
+Models --version,PASS,APSIM 2026.7.8066.0
+No APSIM errors (MessageType 0),PASS,"errors=0, warnings=0"
+6 Report_Season rows for S0-S5,PASS,rows=6
+"2,190 Report_Daily rows (6 x 365)",PASS,rows=2190
+No NaN/Inf in Report_Season,PASS,
+Yield within 0-9000 kg/ha,PASS,3741.5-3829.5
+Season water balance closure < 1 mm,PASS,max |error| = 5.68e-14 mm
+FASW within 0 to (SAT-LL15)/(DUL-LL15) (~1.6); Fw within 0-1,PASS,"FASW 0.000-1.552 (>1 = wetter than DUL, e.g. monsoon or just after irrigation); Fw 0.646-1.000"
+Scenario irrigation totals 0/20/30/40/30/30 mm,PASS,"{'S0': 0.0, 'S1': 20.0, 'S2': 30.0, 'S3': 40.0, 'S4': 30.0, 'S5': 30.0}"
+Scenario dates,PASS,"{'S2': '2026-01-20', 'S1': '2026-01-20', 'S0': '2026-01-20', 'S4': '2026-01-23', 'S3': '2026-01-20', 'S5': '2026-01-25'}"
+S1-S5 identical to S0 before the advisory date,PASS,
+Root-zone FASW on 21-Jan rises S0 < S1 < S2 < S3,PASS,"{'S2': 0.8432, 'S1': 0.7623, 'S0': 0.6007, 'S4': 0.6007, 'S3': 0.9242, 'S5': 0.6007}"
+"Determinism: run 1 vs run 2 (CMP-1.0, 1e-6)",PASS,see SELF_CHECK_run1_vs_run2_summary.csv

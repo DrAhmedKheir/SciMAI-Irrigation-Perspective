@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and this repository."
+title: "SciMAI irrigation Perspective: code and data for evidence-governed AI agents for climate-resilient irrigation advice"
+version: 1.1.0
+date-released: 2026-12-13
+license: MIT
+repository-code: "https://github.com/DrAhmedKheir/SciMAI-Irrigation-Perspective"
+authors:
+  - family-names: Kheir
+    given-names: Ahmed M. S.
+    affiliation: International Center for Agricultural Research in the Dry Areas (ICARDA)
+  - family-names: Ghosh
+    given-names: Aniruddha
+    affiliation: Alliance of Bioversity International and CIAT
+  - family-names: Dhulipala
+    given-names: Ram
+    affiliation: International Livestock Research Institute (ILRI); CGIAR Digital Transformation Accelerator
+  - family-names: Nangia
+    given-names: Vinay
+    affiliation: International Center for Agricultural Research in the Dry Areas (ICARDA)
+keywords: [agentic AI, decision assurance, APSIM, irrigation, crop modelling, value of information]
