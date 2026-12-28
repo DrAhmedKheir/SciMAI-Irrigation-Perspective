@@ -1,0 +1,58 @@
+{
+ "always_release": {
+  "coverage": 1.0,
+  "mean_regret": 8.504647086633788,
+  "unsupported": 0.025735294117647058,
+  "p90": 21.003761319998265
+ },
+ "DA_ER_tau5": {
+  "coverage": 0.6286764705882353,
+  "mean_regret": 1.8135291946757661,
+  "unsupported": 0.003676470588235294
+ },
+ "DA_ER_tau5_consistency_z2.0": {
+  "coverage": 0.7279411764705882,
+  "mean_regret": 3.04769485358003,
+  "unsupported": 0.003676470588235294,
+  "escalated_inconsistent": 0.04779411764705882
+ },
+ "DA_ER_tau5_consistency_z2.5": {
+  "coverage": 0.7536764705882353,
+  "mean_regret": 3.8895015509083795,
+  "unsupported": 0.007352941176470588,
+  "escalated_inconsistent": 0.01838235294117647
+ },
+ "DA_ER_tau5_consistency_z3.0": {
+  "coverage": 0.7647058823529411,
+  "mean_regret": 4.008434229183417,
+  "unsupported": 0.007352941176470588,
+  "escalated_inconsistent": 0.007352941176470588
+ },
+ "DA_ER_tau10": {
+  "coverage": 0.8713235294117647,
+  "mean_regret": 5.2746679316995815,
+  "unsupported": 0.011029411764705883
+ },
+ "DA_ER_tau10_consistency_z2.0": {
+  "coverage": 0.9080882352941176,
+  "mean_regret": 5.2993409809218495,
+  "unsupported": 0.011029411764705883,
+  "escalated_inconsistent": 0.04779411764705882
+ },
+ "DA_ER_tau10_consistency_z2.5": {
+  "coverage": 0.9375,
+  "mean_regret": 6.397165071987265,
+  "unsupported": 0.014705882352941176,
+  "escalated_inconsistent": 0.01838235294117647
+ },
+ "DA_ER_tau10_consistency_z3.0": {
+  "coverage": 0.9485294117647058,
+  "mean_regret": 6.373955954445162,
+  "unsupported": 0.014705882352941176,
+  "escalated_inconsistent": 0.007352941176470588
+ },
+ "mean_abs_z_struct": 0.7518590052861452,
+ "frac_inconsistent_z2": 0.04779411764705882,
+ "mean_regret_nominal_truth": 4.668945326009711,
+ "ER_underestimate_ratio": 2.138847697234527
+}

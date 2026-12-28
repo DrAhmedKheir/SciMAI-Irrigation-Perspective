@@ -1,0 +1,361 @@
+{
+ "lambda_8": {
+  "C1 Conventional scheduling": {
+   "coverage": 1.0,
+   "mean_regret": 18.926814478445152,
+   "p90": 55.78218135088764,
+   "unsupported_pct_of_all": 6.61764705882353,
+   "water_mm": 40.0,
+   "yield_kg": 4073.2076220745275,
+   "net_rupees_loss": 458.9752511022949
+  },
+  "C2 Knowledge-grounded AI (proxy)": {
+   "coverage": 1.0,
+   "mean_regret": 68.26066095277037,
+   "p90": 113.05718072267928,
+   "unsupported_pct_of_all": 16.911764705882355,
+   "water_mm": 30.0,
+   "yield_kg": 3943.8737756002024,
+   "net_rupees_loss": 1655.3210281046813
+  },
+  "C3 Fixed APSIM-type pipeline": {
+   "coverage": 1.0,
+   "mean_regret": 22.983681127075414,
+   "p90": 64.80871022860538,
+   "unsupported_pct_of_all": 7.0588235294117645,
+   "water_mm": 38.38235294117647,
+   "yield_kg": 4056.209578955309,
+   "net_rupees_loss": 557.3542673315787
+  },
+  "C4 SciMAI without Decision Assurance": {
+   "coverage": 1.0,
+   "mean_regret": 12.908909127988823,
+   "p90": 42.90108182741187,
+   "unsupported_pct_of_all": 3.823529411764706,
+   "water_mm": 37.9264705882353,
+   "yield_kg": 4062.637292130866,
+   "net_rupees_loss": 313.041046353729
+  },
+  "C5 SciMAI with Decision Assurance": {
+   "coverage": 0.8808823529411764,
+   "mean_regret": 6.55194396903259,
+   "p90": 0.0,
+   "unsupported_pct_of_all": 1.4705882352941175,
+   "water_mm": 38.497495826377296,
+   "yield_kg": 3958.849333517548,
+   "net_rupees_loss": 158.8846412490403
+  },
+  "C5_escalated_pct": 11.911764705882351,
+  "C5_after_evidence_pct": 15.588235294117647,
+  "queries_per_decision": 0.6411764705882353,
+  "visits_per_decision_C5": 0.275,
+  "conflict_pct": 12.058823529411764,
+  "rmse_fasw_C3": 0.23869305075250008,
+  "rmse_fasw_C4": 0.11385514356416,
+  "sims_per_decision": {
+   "C3": 170,
+   "C4": 3060
+  },
+  "n_decisions": 680,
+  "best_action_share": {
+   "0": 0.044,
+   "1": 0.037,
+   "2": 0.022,
+   "3": 0.816,
+   "4": 0.081
+  },
+  "by_sensor": {
+   "reg3": {
+    "drift": 28.8,
+    "fresh": 21.3,
+    "missing": 21.6
+   },
+   "reg4": {
+    "drift": 16.0,
+    "fresh": 10.8,
+    "missing": 14.8
+   },
+   "reg5": {
+    "drift": 13.4,
+    "fresh": 12.2,
+    "missing": 11.9
+   }
+  },
+  "by_history": {
+   "reg3": {
+    "0": 9.2,
+    "1": 47.2,
+    "2": 25.5
+   },
+   "reg4": {
+    "0": 10.1,
+    "1": 22.5,
+    "2": 0.0
+   }
+  },
+  "by_reported": {
+   "reg3": {
+    "false": 25.1,
+    "true": 20.0
+   },
+   "reg4": {
+    "false": 14.8,
+    "true": 10.2
+   }
+  }
+ },
+ "lambda_12": {
+  "C1 Conventional scheduling": {
+   "coverage": 1.0,
+   "mean_regret": 40.33799364226068,
+   "p90": 133.16278354462247,
+   "unsupported_pct_of_all": 11.76470588235294,
+   "water_mm": 40.0,
+   "yield_kg": 4073.2076220745275,
+   "net_rupees_loss": 978.1963458248214
+  },
+  "C2 Knowledge-grounded AI (proxy)": {
+   "coverage": 1.0,
+   "mean_regret": 49.671840116585884,
+   "p90": 91.7561345107124,
+   "unsupported_pct_of_all": 8.823529411764707,
+   "water_mm": 30.0,
+   "yield_kg": 3943.8737756002024,
+   "net_rupees_loss": 1204.5421228272078
+  },
+  "C3 Fixed APSIM-type pipeline": {
+   "coverage": 1.0,
+   "mean_regret": 39.89842030419614,
+   "p90": 126.8430919627449,
+   "unsupported_pct_of_all": 11.029411764705882,
+   "water_mm": 35.338235294117645,
+   "yield_kg": 4017.7060189420044,
+   "net_rupees_loss": 967.5366923767563
+  },
+  "C4 SciMAI without Decision Assurance": {
+   "coverage": 1.0,
+   "mean_regret": 22.475850787480628,
+   "p90": 66.8766352000672,
+   "unsupported_pct_of_all": 6.470588235294119,
+   "water_mm": 33.48529411764706,
+   "yield_kg": 4012.8932943410728,
+   "net_rupees_loss": 545.0393815964052
+  },
+  "C5 SciMAI with Decision Assurance": {
+   "coverage": 0.8470588235294118,
+   "mean_regret": 16.40605319352917,
+   "p90": 61.474979261684894,
+   "unsupported_pct_of_all": 4.117647058823529,
+   "water_mm": 34.91319444444444,
+   "yield_kg": 3950.8165798917616,
+   "net_rupees_loss": 397.8467899430824
+  },
+  "C5_escalated_pct": 15.294117647058824,
+  "C5_after_evidence_pct": 19.411764705882355,
+  "queries_per_decision": 0.6720588235294118,
+  "visits_per_decision_C5": 0.34705882352941175,
+  "conflict_pct": 10.147058823529411,
+  "rmse_fasw_C3": 0.23733012007535914,
+  "rmse_fasw_C4": 0.11590825093753249,
+  "sims_per_decision": {
+   "C3": 170,
+   "C4": 3060
+  },
+  "n_decisions": 680,
+  "best_action_share": {
+   "0": 0.147,
+   "1": 0.044,
+   "2": 0.066,
+   "3": 0.676,
+   "4": 0.066
+  },
+  "by_sensor": {
+   "reg3": {
+    "drift": 45.6,
+    "fresh": 39.4,
+    "missing": 36.4
+   },
+   "reg4": {
+    "drift": 30.8,
+    "fresh": 18.1,
+    "missing": 24.0
+   },
+   "reg5": {
+    "drift": 23.7,
+    "fresh": 19.5,
+    "missing": 23.0
+   }
+  },
+  "by_history": {
+   "reg3": {
+    "0": 22.1,
+    "1": 74.6,
+    "2": 32.9
+   },
+   "reg4": {
+    "0": 18.9,
+    "1": 32.2,
+    "2": 13.4
+   }
+  },
+  "by_reported": {
+   "reg3": {
+    "false": 44.6,
+    "true": 31.9
+   },
+   "reg4": {
+    "false": 23.5,
+    "true": 20.7
+   }
+  }
+ },
+ "tau_sweep_lambda12": [
+  {
+   "tau": 2,
+   "coverage": 0.6941176470588235,
+   "mean_regret": 10.634598633778015,
+   "unsupported_pct": 2.0588235294117645,
+   "visits": 0.5176470588235295
+  },
+  {
+   "tau": 5,
+   "coverage": 0.7647058823529411,
+   "mean_regret": 13.98799394372534,
+   "unsupported_pct": 3.2352941176470593,
+   "visits": 0.4308823529411765
+  },
+  {
+   "tau": 10,
+   "coverage": 0.8470588235294118,
+   "mean_regret": 16.40605319352917,
+   "unsupported_pct": 4.117647058823529,
+   "visits": 0.34705882352941175
+  },
+  {
+   "tau": 20,
+   "coverage": 0.9352941176470588,
+   "mean_regret": 17.573425075017553,
+   "unsupported_pct": 4.264705882352941,
+   "visits": 0.2426470588235294
+  },
+  {
+   "tau": 40,
+   "coverage": 0.9764705882352941,
+   "mean_regret": 19.635423303602472,
+   "unsupported_pct": 5.0,
+   "visits": 0.17205882352941176
+  },
+  {
+   "tau": 1000000000.0,
+   "coverage": 1.0,
+   "mean_regret": 20.324707114824562,
+   "unsupported_pct": 5.4411764705882355,
+   "visits": 0.11764705882352941
+  }
+ ],
+ "lambda_15": {
+  "C1 Conventional scheduling": {
+   "coverage": 1.0,
+   "mean_regret": 79.58290854523976,
+   "p90": 215.33336118973466,
+   "unsupported_pct_of_all": 26.47058823529412,
+   "water_mm": 40.0,
+   "yield_kg": 4073.2076220745275,
+   "net_rupees_loss": 1929.8855322220643
+  },
+  "C2 Knowledge-grounded AI (proxy)": {
+   "coverage": 1.0,
+   "mean_regret": 58.91675501956499,
+   "p90": 143.83891571114373,
+   "unsupported_pct_of_all": 16.911764705882355,
+   "water_mm": 30.0,
+   "yield_kg": 3943.8737756002024,
+   "net_rupees_loss": 1428.731309224451
+  },
+  "C3 Fixed APSIM-type pipeline": {
+   "coverage": 1.0,
+   "mean_regret": 50.31041719387665,
+   "p90": 172.73320555139935,
+   "unsupported_pct_of_all": 17.205882352941178,
+   "water_mm": 26.558823529411764,
+   "yield_kg": 3900.862466367067,
+   "net_rupees_loss": 1220.027616951509
+  },
+  "C4 SciMAI without Decision Assurance": {
+   "coverage": 1.0,
+   "mean_regret": 24.575590890580834,
+   "p90": 83.76165074716072,
+   "unsupported_pct_of_all": 7.794117647058823,
+   "water_mm": 21.294117647058822,
+   "yield_kg": 3847.6267044350684,
+   "net_rupees_loss": 595.9580790965853
+  },
+  "C5 SciMAI with Decision Assurance": {
+   "coverage": 0.7867647058823529,
+   "mean_regret": 19.44393914265831,
+   "p90": 66.76364135481764,
+   "unsupported_pct_of_all": 4.852941176470589,
+   "water_mm": 22.05607476635514,
+   "yield_kg": 3920.288096736014,
+   "net_rupees_loss": 471.515524209464
+  },
+  "C5_escalated_pct": 21.323529411764707,
+  "C5_after_evidence_pct": 23.38235294117647,
+  "queries_per_decision": 0.638235294117647,
+  "visits_per_decision_C5": 0.4470588235294118,
+  "conflict_pct": 8.823529411764707,
+  "rmse_fasw_C3": 0.22895783126909203,
+  "rmse_fasw_C4": 0.11393330782350762,
+  "sims_per_decision": {
+   "C3": 170,
+   "C4": 3060
+  },
+  "n_decisions": 680,
+  "best_action_share": {
+   "0": 0.441,
+   "1": 0.051,
+   "2": 0.037,
+   "3": 0.419,
+   "4": 0.051
+  },
+  "by_sensor": {
+   "reg3": {
+    "drift": 53.0,
+    "fresh": 50.1,
+    "missing": 49.1
+   },
+   "reg4": {
+    "drift": 25.9,
+    "fresh": 25.8,
+    "missing": 21.6
+   },
+   "reg5": {
+    "drift": 21.1,
+    "fresh": 28.3,
+    "missing": 21.6
+   }
+  },
+  "by_history": {
+   "reg3": {
+    "0": 36.3,
+    "1": 75.9,
+    "2": 49.9
+   },
+   "reg4": {
+    "0": 31.8,
+    "1": 16.2,
+    "2": 10.7
+   }
+  },
+  "by_reported": {
+   "reg3": {
+    "false": 60.1,
+    "true": 35.7
+   },
+   "reg4": {
+    "false": 21.4,
+    "true": 29.4
+   }
+  }
+ }
+}

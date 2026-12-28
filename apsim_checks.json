@@ -1,0 +1,322 @@
+{
+ "nan_daily": 0,
+ "nan_season": 0,
+ "fasw_range": [
+  0.0,
+  1.552191868347083
+ ],
+ "fw_range": [
+  0.3294823528124869,
+  1.0
+ ],
+ "yield_range": [
+  0.0,
+  4767.30913461461
+ ],
+ "seasonET_range": [
+  30.612080151339416,
+  522.6652643191774
+ ],
+ "seasonET_below150": 55,
+ "n_season_rows": 682,
+ "poc_season_rows": 0,
+ "poc": {
+  "S0": {
+   "closure_mm": -2.2737367544323206e-13,
+   "scen_dates": [],
+   "scen_amt": [],
+   "fasw_0121": 0.6410146157813656,
+   "fasw_0120": 0.670209091873499,
+   "grain_end": 1637.1237865364487,
+   "biomass_end": 6118.459942500167,
+   "et_end": 270.978627147024,
+   "zadok_end": 89.85323137431809,
+   "das_end": 161,
+   "flower_das": 91,
+   "zadok87_das": 134,
+   "meanFw": 0.896115005614601,
+   "minFw": 0.34466418812679334
+  },
+  "S1": {
+   "closure_mm": -5.684341886080802e-14,
+   "scen_dates": [
+    "2026-01-20"
+   ],
+   "scen_amt": [
+    20.0
+   ],
+   "fasw_0121": 0.8026102007821129,
+   "fasw_0120": 0.670209091873499,
+   "grain_end": 1813.4117143454034,
+   "biomass_end": 6392.748916442739,
+   "et_end": 290.6636539198297,
+   "zadok_end": 89.85323137431809,
+   "das_end": 161,
+   "flower_das": 91,
+   "zadok87_das": 134,
+   "meanFw": 0.914878625731524,
+   "minFw": 0.3294823528124869
+  },
+  "S2": {
+   "closure_mm": 2.8421709430404007e-13,
+   "scen_dates": [
+    "2026-01-20"
+   ],
+   "scen_amt": [
+    30.0
+   ],
+   "fasw_0121": 0.8835368239469419,
+   "fasw_0120": 0.670209091873499,
+   "grain_end": 1924.5897722877114,
+   "biomass_end": 6542.234503891842,
+   "et_end": 299.94036175264193,
+   "zadok_end": 89.85323137431809,
+   "das_end": 161,
+   "flower_das": 91,
+   "zadok87_das": 134,
+   "meanFw": 0.9237101132221306,
+   "minFw": 0.3356892230237134
+  },
+  "S3": {
+   "closure_mm": -2.8421709430404007e-13,
+   "scen_dates": [
+    "2026-01-20"
+   ],
+   "scen_amt": [
+    40.0
+   ],
+   "fasw_0121": 0.9645222664387408,
+   "fasw_0120": 0.670209091873499,
+   "grain_end": 2025.1175411899799,
+   "biomass_end": 6688.682523358822,
+   "et_end": 308.88070410630405,
+   "zadok_end": 89.85323137431809,
+   "das_end": 161,
+   "flower_das": 91,
+   "zadok87_das": 134,
+   "meanFw": 0.935334067830555,
+   "minFw": 0.35162641765520664
+  },
+  "S4": {
+   "closure_mm": 4.547473508864641e-13,
+   "scen_dates": [
+    "2026-01-23"
+   ],
+   "scen_amt": [
+    30.0
+   ],
+   "fasw_0121": 0.6410146157813656,
+   "fasw_0120": 0.670209091873499,
+   "grain_end": 1923.5439674208524,
+   "biomass_end": 6540.240992630314,
+   "et_end": 300.22794110979197,
+   "zadok_end": 89.85323137431809,
+   "das_end": 161,
+   "flower_das": 91,
+   "zadok87_das": 134,
+   "meanFw": 0.923590440477485,
+   "minFw": 0.33421503578075584
+  },
+  "S5": {
+   "closure_mm": 0.0,
+   "scen_dates": [
+    "2026-01-25"
+   ],
+   "scen_amt": [
+    30.0
+   ],
+   "fasw_0121": 0.6410146157813656,
+   "fasw_0120": 0.670209091873499,
+   "grain_end": 1922.6035062603432,
+   "biomass_end": 6539.5188690383275,
+   "et_end": 300.4162404782463,
+   "zadok_end": 89.85323137431809,
+   "das_end": 161,
+   "flower_das": 91,
+   "zadok87_das": 134,
+   "meanFw": 0.9234081020064998,
+   "minFw": 0.33193805224090234
+  }
+ },
+ "identical_before_date": true,
+ "monotonic_S0_S3": true,
+ "max_abs_closure_mm": 4.547473508864641e-13,
+ "lt_mean": {
+  "Auto_FASW50": 1355.5,
+  "Auto_FASW70": 1424.5,
+  "CRI_only": 1117.8,
+  "Limited_3": 1376.4,
+  "Rainfed": 781.8,
+  "Recommended_6": 1709.0
+ },
+ "lt_median": {
+  "Auto_FASW50": 1421.5,
+  "Auto_FASW70": 1525.7,
+  "CRI_only": 1125.8,
+  "Limited_3": 1371.4,
+  "Rainfed": 943.6,
+  "Recommended_6": 1757.1
+ },
+ "ordering_frac": 0.6666666666666666,
+ "failure_seasons_all_strategies": [
+  1990,
+  1994,
+  2004,
+  2007,
+  2016
+ ],
+ "rec6_lt10": 6,
+ "rec6_mean_excl_fail": 1984.583531091054,
+ "das_harvest": {
+  "Auto_FASW50": 158.5,
+  "Auto_FASW70": 158.5,
+  "CRI_only": 158.5,
+  "Limited_3": 158.5,
+  "Rainfed": 158.5,
+  "Recommended_6": 158.5
+ },
+ "das_harvest_range": [
+  151,
+  352
+ ],
+ "harvest_after_may1_frac": 0.17592592592592593,
+ "gxs": [
+  {
+   "Cultivar": "Hartog",
+   "SowingDate": "1-Dec",
+   "Y": 1040,
+   "DAS": 178.0,
+   "n": 25
+  },
+  {
+   "Cultivar": "Hartog",
+   "SowingDate": "1-Nov",
+   "Y": 2113,
+   "DAS": 152.0,
+   "n": 26
+  },
+  {
+   "Cultivar": "Hartog",
+   "SowingDate": "15-Nov",
+   "Y": 1696,
+   "DAS": 159.0,
+   "n": 26
+  },
+  {
+   "Cultivar": "Janz",
+   "SowingDate": "1-Dec",
+   "Y": 1291,
+   "DAS": 154.0,
+   "n": 26
+  },
+  {
+   "Cultivar": "Janz",
+   "SowingDate": "1-Nov",
+   "Y": 2493,
+   "DAS": 135.0,
+   "n": 26
+  },
+  {
+   "Cultivar": "Janz",
+   "SowingDate": "15-Nov",
+   "Y": 1876,
+   "DAS": 141.0,
+   "n": 26
+  },
+  {
+   "Cultivar": "Sunstate",
+   "SowingDate": "1-Dec",
+   "Y": 1273,
+   "DAS": 148.0,
+   "n": 26
+  },
+  {
+   "Cultivar": "Sunstate",
+   "SowingDate": "1-Nov",
+   "Y": 2336,
+   "DAS": 133.0,
+   "n": 26
+  },
+  {
+   "Cultivar": "Sunstate",
+   "SowingDate": "15-Nov",
+   "Y": 1844,
+   "DAS": 138.0,
+   "n": 26
+  },
+  {
+   "Cultivar": "Yitpi",
+   "SowingDate": "1-Dec",
+   "Y": 1242,
+   "DAS": 178.0,
+   "n": 25
+  },
+  {
+   "Cultivar": "Yitpi",
+   "SowingDate": "1-Nov",
+   "Y": 2693,
+   "DAS": 152.0,
+   "n": 26
+  },
+  {
+   "Cultivar": "Yitpi",
+   "SowingDate": "15-Nov",
+   "Y": 2030,
+   "DAS": 159.0,
+   "n": 26
+  }
+ ],
+ "nitrogen": [
+  {
+   "Nitrogen": "N0",
+   "Y": 531.5,
+   "prot": 12.3,
+   "n": 26
+  },
+  {
+   "Nitrogen": "N120_3split",
+   "Y": 1692.8,
+   "prot": 14.9,
+   "n": 26
+  },
+  {
+   "Nitrogen": "N120_basal",
+   "Y": 1695.0,
+   "prot": 14.9,
+   "n": 26
+  },
+  {
+   "Nitrogen": "N120_split",
+   "Y": 1696.0,
+   "prot": 14.9,
+   "n": 26
+  },
+  {
+   "Nitrogen": "N180_split",
+   "Y": 1694.5,
+   "prot": 15.1,
+   "n": 26
+  },
+  {
+   "Nitrogen": "N60_split",
+   "Y": 1420.0,
+   "prot": 14.6,
+   "n": 26
+  }
+ ],
+ "msg_types": [
+  {
+   "MessageType": 1,
+   "n": 12
+  },
+  {
+   "MessageType": 2,
+   "n": 1402
+  },
+  {
+   "MessageType": 3,
+   "n": 49886
+  }
+ ],
+ "terminated_normally": 30
+}
